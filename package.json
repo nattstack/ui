@@ -29,7 +29,7 @@
     "tailwindcss": "^4.3.3",
     "turbo": "2.10.12"
   },
-  "packageManager": "bun@1.3.0",
+  "packageManager": "bun@1.4.2",
   "catalog": {
     "@base-ui/react": "1.6.0",
     "@types/react": "19.2.17",
