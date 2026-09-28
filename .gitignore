@@ -1,5 +1,5 @@
 .env
-.next
+.output
 .turbo
 dist
 next-env.d.ts
