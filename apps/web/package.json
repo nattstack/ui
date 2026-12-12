@@ -20,6 +20,7 @@
   "dependencies": {
     "@base-ui/react": "1.9.0",
     "@lobehub/icons": "6.21.0",
+    "@lobehub/ui": "6.29.8",
     "@nattstack/icons": "npm:nucleo-ui-outline-18@1.5.1",
     "@nattstack/ui": "workspace:*",
     "@openpanel/web": "1.5.0",
