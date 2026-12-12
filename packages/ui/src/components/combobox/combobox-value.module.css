@@ -1,0 +1,18 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    color: var(--color-text-primary);
+    font-size: 14px;
+    font-weight: 450;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* The placeholder state lives on the surrounding trigger button. */
+  [data-placeholder] .base {
+    color: var(--color-neutral-9);
+  }
+}

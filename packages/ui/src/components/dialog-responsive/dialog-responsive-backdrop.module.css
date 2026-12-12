@@ -1,0 +1,27 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    --backdrop-opacity: var(--opacity-dialog-backdrop);
+    background-color: black;
+    inset: 0;
+    opacity: calc(var(--backdrop-opacity) * (1 - var(--drawer-swipe-progress)));
+    outline-color: var(--color-accent-9);
+    position: fixed;
+    transition-duration: 150ms;
+    transition-property: opacity;
+  }
+
+  .base:is([data-ending-style], [data-starting-style]) {
+    opacity: 0;
+  }
+
+  .base:is([data-ending-style]) {
+    transition-duration: calc(var(--drawer-swipe-strength) * 400ms);
+  }
+
+  .base:is([data-swiping]) {
+    transition-duration: 0ms;
+  }
+}

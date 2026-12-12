@@ -2,7 +2,7 @@
 
 import type { ComponentProps, JSX } from "react"
 import { cn } from "../cn"
-import { inputStylesBy, inputStyles } from "./input.stylex"
+import inputStyles from "./input.module.css"
 
 export interface InputProps extends Omit<ComponentProps<"input">, "aria-pressed"> {
   active?: boolean
@@ -27,8 +27,8 @@ export function Input(props: InputProps): JSX.Element {
 
   const combinedClassName = cn(
     inputStyles.base,
-    inputStylesBy.size[size],
-    rounded && inputStylesBy.rounded.full,
+    inputStyles[`size_${size}`],
+    rounded && inputStyles.rounded_full,
     className,
   )
 

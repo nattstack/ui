@@ -1,7 +1,7 @@
 import { Select as BaseSelect } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerTriggerStylesBy, pickerTriggerStyles } from "../picker/picker-trigger.stylex"
+import pickerTriggerStyles from "../picker/picker-trigger.module.css"
 
 export interface SelectTriggerProps extends BaseSelect.Trigger.Props {
   rounded?: boolean
@@ -15,8 +15,8 @@ export function SelectTrigger(props: SelectTriggerProps): JSX.Element {
 
   const combinedClassName = cn(
     pickerTriggerStyles.base,
-    pickerTriggerStylesBy.size[size],
-    rounded && pickerTriggerStylesBy.rounded.full,
+    pickerTriggerStyles[`size_${size}`],
+    rounded && pickerTriggerStyles.rounded_full,
     className,
   )
 
@@ -24,7 +24,7 @@ export function SelectTrigger(props: SelectTriggerProps): JSX.Element {
     <BaseSelect.Trigger className={combinedClassName} data-component="select-trigger" {...rest}>
       {children}
 
-      <BaseSelect.Icon className={cn(pickerTriggerStyles.icon)} data-component="select-icon">
+      <BaseSelect.Icon className={pickerTriggerStyles.icon} data-component="select-icon">
         {/* chevron-down */}
         <svg height="14" viewBox="0 0 18 18" width="14" xmlns="http://www.w3.org/2000/svg">
           <polyline

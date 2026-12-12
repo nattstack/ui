@@ -1,7 +1,7 @@
 import { Tooltip as BaseTooltip } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { tooltipPopupStyles } from "./tooltip-popup.stylex"
+import tooltipPopupStyles from "./tooltip-popup.module.css"
 
 export interface TooltipPopupProps
   extends Pick<BaseTooltip.Positioner.Props, "side" | "sideOffset">, BaseTooltip.Popup.Props {}
@@ -12,9 +12,9 @@ export function TooltipPopup(props: TooltipPopupProps): JSX.Element {
   const combinedClassName = cn(tooltipPopupStyles.base, className)
 
   return (
-    <BaseTooltip.Portal className={cn(tooltipPopupStyles.portal)}>
+    <BaseTooltip.Portal className={tooltipPopupStyles.portal}>
       <BaseTooltip.Positioner
-        className={cn(tooltipPopupStyles.positioner)}
+        className={tooltipPopupStyles.positioner}
         side={side}
         sideOffset={sideOffset}
       >

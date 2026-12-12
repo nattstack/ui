@@ -1,7 +1,7 @@
 import { Menu as BaseMenu } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerItemStyles } from "../picker/picker-item.stylex"
+import pickerItemStyles from "../picker/picker-item.module.css"
 
 export interface MenuRadioItemProps extends Omit<BaseMenu.RadioItem.Props, "className"> {
   className?: string
@@ -14,12 +14,12 @@ export function MenuRadioItem(props: MenuRadioItemProps): JSX.Element {
 
   return (
     <BaseMenu.RadioItem className={combinedClassName} data-component="menu-radio-item" {...rest}>
-      <span className={cn(pickerItemStyles.label)} data-component="menu-radio-item-text">
+      <span className={pickerItemStyles.label} data-component="menu-radio-item-text">
         {children}
       </span>
 
       <BaseMenu.RadioItemIndicator
-        className={cn(pickerItemStyles.indicator)}
+        className={pickerItemStyles.indicator}
         data-component="menu-radio-item-indicator"
       >
         {/* check */}

@@ -1,0 +1,35 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    align-items: center;
+    border-radius: 8px;
+    color: var(--color-neutral-11);
+    column-gap: 8px;
+    cursor: pointer;
+    display: flex;
+    flex-shrink: 0;
+    font-size: 14px;
+    font-weight: 450;
+    margin-bottom: 6px;
+    outline-color: var(--color-accent-9);
+    outline-offset: -2px;
+    outline-style: solid;
+    outline-width: 0;
+    padding-block: 6px;
+    padding-inline: 12px;
+    transition-duration: 150ms;
+    transition-property: color;
+    white-space: nowrap;
+  }
+
+  .base:hover,
+  .base:is([data-active]) {
+    color: var(--color-neutral-12);
+  }
+
+  .base:focus-visible {
+    outline-width: 2px;
+  }
+}

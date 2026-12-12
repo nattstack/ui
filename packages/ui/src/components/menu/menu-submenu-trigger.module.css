@@ -1,0 +1,28 @@
+/* Extends picker/picker-item.module.css: loaded after it, so the open state keeps
+   the trigger visually active once the highlight has moved into the submenu. */
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: transparent;
+  }
+
+  .base:is([data-popup-open]) {
+    background-color: var(--color-neutral-3);
+  }
+
+  /* =================================================== */
+  /* Icon */
+  /* =================================================== */
+  .icon {
+    align-items: center;
+    color: var(--color-text-secondary);
+    display: flex;
+    flex-shrink: 0;
+    height: 16px;
+    justify-content: center;
+    margin-left: auto;
+    width: 16px;
+  }
+}

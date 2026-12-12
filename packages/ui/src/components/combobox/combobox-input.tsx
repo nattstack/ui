@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { comboboxInputStylesBy, comboboxInputStyles } from "./combobox-input.stylex"
+import comboboxInputStyles from "./combobox-input.module.css"
 
 export interface ComboboxInputProps extends Omit<BaseCombobox.Input.Props, "className" | "size"> {
   className?: string
@@ -16,28 +16,28 @@ export function ComboboxInput(props: ComboboxInputProps): JSX.Element {
 
   const combinedClassName = cn(
     comboboxInputStyles.base,
-    comboboxInputStylesBy.size[size],
-    rounded && comboboxInputStylesBy.rounded.full,
+    comboboxInputStyles[`size_${size}`],
+    rounded && comboboxInputStyles.rounded_full,
     className,
   )
 
   return (
     <BaseCombobox.InputGroup className={combinedClassName} data-component="combobox-input-group">
       <BaseCombobox.Input
-        className={cn(comboboxInputStyles.input)}
+        className={comboboxInputStyles.input}
         data-component="combobox-input"
         disabled={disabled}
         {...rest}
       />
 
       <BaseCombobox.Trigger
-        className={cn(comboboxInputStyles.trigger)}
+        className={comboboxInputStyles.trigger}
         data-component="combobox-input-trigger"
         disabled={disabled}
         tabIndex={-1}
       >
         <BaseCombobox.Icon
-          className={cn(comboboxInputStyles.icon)}
+          className={comboboxInputStyles.icon}
           data-component="combobox-input-icon"
         >
           {/* chevron-down */}

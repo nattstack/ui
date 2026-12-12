@@ -1,6 +1,6 @@
 import type { ComponentProps, CSSProperties, JSX } from "react"
 import { cn } from "../cn"
-import { spacerStyles } from "./spacer.stylex"
+import spacerStyles from "./spacer.module.css"
 
 export interface SpacerProps extends Omit<ComponentProps<"div">, "children"> {
   height?: CSSProperties["height"]

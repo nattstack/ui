@@ -21,7 +21,6 @@
     "version": "npm view @nattstack/ui versions"
   },
   "devDependencies": {
-    "@stylexjs/eslint-plugin": "0.19.2",
     "eslint-plugin-better-tailwindcss": "4.12.0",
     "eslint-plugin-perfectionist": "5.14.0",
     "oxfmt": "0.82.0",

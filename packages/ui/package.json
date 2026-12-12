@@ -1,7 +1,7 @@
 {
   "name": "@nattstack/ui",
   "version": "0.1.4",
-  "description": "A collection of reusable React components built with Base UI and StyleX",
+  "description": "A collection of reusable React components built with Base UI, TypeScript, and CSS Modules",
   "keywords": [
     "base-ui",
     "components",
@@ -33,7 +33,7 @@
     },
     "./baseline": "./dist/baseline/index.css",
     "./colors": "./dist/colors/index.css",
-    "./components": "./dist/components/stylex.css",
+    "./components": "./dist/components/components.css",
     "./tailwind-colors": "./dist/tailwind-colors/index.css",
     "./tailwind-tokenless-10": "./dist/tailwind-tokenless/10/index.css",
     "./tailwind-tokenless-16": "./dist/tailwind-tokenless/16/index.css"
@@ -49,11 +49,9 @@
     "release": "bun publish"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
-    "@stylexjs/stylex": "0.19.2"
+    "@base-ui/react": "1.9.0"
   },
   "devDependencies": {
-    "@stylexjs/unplugin": "0.19.2",
     "@tsdown/css": "0.23.10",
     "@types/bun": "1.4.5",
     "tsdown": "0.23.10",

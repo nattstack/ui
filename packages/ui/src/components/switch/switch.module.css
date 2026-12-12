@@ -1,0 +1,66 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: var(--color-neutral-6);
+    border-radius: 9999px;
+    cursor: pointer;
+    display: flex;
+    flex-shrink: 0;
+    opacity: 1;
+    outline-color: var(--color-accent-9);
+    outline-offset: 2px;
+    outline-style: solid;
+    outline-width: 0;
+    overflow: hidden;
+    padding: 2px;
+    transition-duration: 150ms;
+    transition-property: background-color;
+  }
+
+  .base:is([data-checked]) {
+    background-color: var(--color-accent-9);
+  }
+
+  .base:is([data-disabled]) {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  .base:focus-visible {
+    outline-width: 2px;
+  }
+
+  /* =================================================== */
+  /* Size */
+  /* =================================================== */
+  .size_18 {
+    --translateX: 12px;
+    height: 18px;
+    width: 30px;
+  }
+
+  .size_24 {
+    --translateX: 16px;
+    height: 24px;
+    width: 40px;
+  }
+
+  /* =================================================== */
+  /* Thumb */
+  /* =================================================== */
+  .thumb {
+    aspect-ratio: 1 / 1;
+    background-color: white;
+    border-radius: 9999px;
+    height: 100%;
+    transform: none;
+    transition-duration: 150ms;
+    transition-property: transform;
+  }
+
+  .thumb:is([data-checked]) {
+    transform: translateX(var(--translateX));
+  }
+}

@@ -1,9 +1,9 @@
 import { Menu as BaseMenu } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerListStyles } from "../picker/picker-list.stylex"
-import { pickerPopupStyles } from "../picker/picker-popup.stylex"
-import { menuContentStyles } from "./menu-content.stylex"
+import pickerListStyles from "../picker/picker-list.module.css"
+import pickerPopupStyles from "../picker/picker-popup.module.css"
+import menuContentStyles from "./menu-content.module.css"
 
 export interface MenuContentProps
   extends
@@ -58,7 +58,7 @@ export function MenuContent(props: MenuContentProps): JSX.Element {
         alignOffset={alignOffset}
         anchor={anchor}
         arrowPadding={arrowPadding}
-        className={cn(pickerPopupStyles.positioner)}
+        className={pickerPopupStyles.positioner}
         collisionAvoidance={collisionAvoidance}
         collisionBoundary={collisionBoundary}
         collisionPadding={collisionPadding}
@@ -70,7 +70,7 @@ export function MenuContent(props: MenuContentProps): JSX.Element {
         sticky={sticky}
       >
         <BaseMenu.Popup className={combinedClassName} data-component="menu-content" {...rest}>
-          <div className={cn(pickerListStyles.base)} data-component="menu-list">
+          <div className={pickerListStyles.base} data-component="menu-list">
             {children}
           </div>
         </BaseMenu.Popup>

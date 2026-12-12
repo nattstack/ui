@@ -1,37 +1,14 @@
-import * as stylex from "@stylexjs/stylex"
-import type { CompiledStyles, InlineStyles, StyleXArray } from "@stylexjs/stylex"
-
-type StylexStyle = StyleXArray<
-  boolean | CompiledStyles | false | null | Readonly<[CompiledStyles, InlineStyles]> | undefined
->
+type ClassValue = ((...args: never[]) => unknown) | false | null | string | undefined
 
 /**
- * Compile StyleX styles and join class names, dropping empty values.
+ * Join class names, dropping empty and falsy values.
  *
- * `cn` is short for class names.
+ * `cn` is short for class names. Functions (Base UI's state-based `className`)
+ * are ignored, as they were before.
  *
- * @param {unknown[]} values - StyleX styles, class strings, and optional empty values to ignore.
+ * @param {ClassValue[]} values - Class strings and optional values to ignore.
  * @returns {string} A single space-separated class string.
  */
-export function cn(...values: unknown[]): string {
-  const stylexStyles: StylexStyle[] = []
-  const classNames: string[] = []
-
-  for (const value of values) {
-    if (typeof value === "string") {
-      if (value !== "") {
-        classNames.push(value)
-      }
-    } else if (typeof value !== "function") {
-      stylexStyles.push(value as StylexStyle)
-    }
-  }
-
-  const compiled =
-    stylexStyles.length === 0
-      ? ""
-      : ((stylex.props as (...args: StylexStyle[]) => { className?: string })(...stylexStyles)
-          .className ?? "")
-
-  return [compiled, ...classNames].filter((value) => value !== "").join(" ")
+export function cn(...values: ClassValue[]): string {
+  return values.filter((value) => typeof value === "string" && value !== "").join(" ")
 }

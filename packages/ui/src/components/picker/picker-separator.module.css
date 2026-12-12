@@ -1,0 +1,12 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: var(--color-border);
+    flex-shrink: 0;
+    height: 1px;
+    margin-block: 2px;
+    margin-inline: 8px;
+  }
+}

@@ -1,4 +1,3 @@
-import stylex from "@stylexjs/unplugin"
 import { defineConfig } from "tsdown"
 
 export default defineConfig({
@@ -14,6 +13,14 @@ export default defineConfig({
     { from: "src/tailwind-colors", to: "dist" },
     { from: "src/tailwind-tokenless", to: "dist" },
   ],
+  css: {
+    /* Every component's CSS module is extracted into one file: the ./components export. */
+    fileName: "components.css",
+    modules: {
+      generateScopedName: "[name]_[local]_[hash]",
+    },
+    splitting: false,
+  },
   dts: {
     build: true,
   },
@@ -21,13 +28,5 @@ export default defineConfig({
   format: "esm",
   outDir: "dist/components",
   platform: "browser",
-  plugins: [
-    stylex.rolldown({
-      cssInjectionTarget: (fileName) => fileName.includes("stylex.css"),
-      useCSSLayers: {
-        prefix: "components",
-      },
-    }),
-  ],
   unbundle: true,
 })

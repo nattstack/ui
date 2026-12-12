@@ -1,0 +1,13 @@
+/* Extends input.module.css: loaded after it, so these win over its base styles. */
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    height: auto;
+    max-height: none;
+    min-height: 66px;
+    padding: 12px;
+    resize: vertical;
+  }
+}

@@ -1,9 +1,9 @@
 import { Menu as BaseMenu } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerItemStyles } from "../picker/picker-item.stylex"
-import { menuItemStyles } from "./menu-item.stylex"
-import { menuSubmenuTriggerStyles } from "./menu-submenu-trigger.stylex"
+import pickerItemStyles from "../picker/picker-item.module.css"
+import menuItemStyles from "./menu-item.module.css"
+import menuSubmenuTriggerStyles from "./menu-submenu-trigger.module.css"
 
 export interface MenuSubmenuTriggerProps extends Omit<BaseMenu.SubmenuTrigger.Props, "className"> {
   className?: string
@@ -27,10 +27,7 @@ export function MenuSubmenuTrigger(props: MenuSubmenuTriggerProps): JSX.Element 
     >
       {children}
 
-      <span
-        className={cn(menuSubmenuTriggerStyles.icon)}
-        data-component="menu-submenu-trigger-icon"
-      >
+      <span className={menuSubmenuTriggerStyles.icon} data-component="menu-submenu-trigger-icon">
         {/* chevron-right */}
         <svg
           height="14px"

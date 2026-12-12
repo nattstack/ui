@@ -1,0 +1,17 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    color: var(--color-text-primary);
+    font-size: 14px;
+    font-weight: 450;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .base:is([data-placeholder]) {
+    color: var(--color-neutral-9);
+  }
+}

@@ -1,8 +1,8 @@
 import { Menu as BaseMenu } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerItemStyles } from "../picker/picker-item.stylex"
-import { menuItemStyles } from "./menu-item.stylex"
+import pickerItemStyles from "../picker/picker-item.module.css"
+import menuItemStyles from "./menu-item.module.css"
 
 export interface MenuItemProps extends Omit<BaseMenu.Item.Props, "className"> {
   className?: string

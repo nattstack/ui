@@ -1,7 +1,7 @@
 import { Drawer as BaseDrawer } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { dialogResponsiveViewportStyles } from "./dialog-responsive-viewport.stylex"
+import dialogResponsiveViewportStyles from "./dialog-responsive-viewport.module.css"
 
 export interface DialogResponsiveViewportProps extends BaseDrawer.Viewport.Props {}
 

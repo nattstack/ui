@@ -1,0 +1,12 @@
+/* Extends picker/picker-item.module.css: menu items render their children directly
+   instead of inside the picker label span, so the label typography lives on the item. */
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    color: var(--color-text-primary);
+    font-size: 14px;
+    font-weight: 450;
+  }
+}

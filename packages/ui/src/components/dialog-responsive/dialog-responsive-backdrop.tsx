@@ -1,7 +1,7 @@
 import { Drawer as BaseDrawer } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { dialogResponsiveBackdropStyles } from "./dialog-responsive-backdrop.stylex"
+import dialogResponsiveBackdropStyles from "./dialog-responsive-backdrop.module.css"
 
 export interface DialogResponsiveBackdropProps extends BaseDrawer.Backdrop.Props {}
 

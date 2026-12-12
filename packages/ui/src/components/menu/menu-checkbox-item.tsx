@@ -1,7 +1,7 @@
 import { Menu as BaseMenu } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerItemStyles } from "../picker/picker-item.stylex"
+import pickerItemStyles from "../picker/picker-item.module.css"
 
 export interface MenuCheckboxItemProps extends Omit<BaseMenu.CheckboxItem.Props, "className"> {
   className?: string
@@ -18,12 +18,12 @@ export function MenuCheckboxItem(props: MenuCheckboxItemProps): JSX.Element {
       data-component="menu-checkbox-item"
       {...rest}
     >
-      <span className={cn(pickerItemStyles.label)} data-component="menu-checkbox-item-text">
+      <span className={pickerItemStyles.label} data-component="menu-checkbox-item-text">
         {children}
       </span>
 
       <BaseMenu.CheckboxItemIndicator
-        className={cn(pickerItemStyles.indicator)}
+        className={pickerItemStyles.indicator}
         data-component="menu-checkbox-item-indicator"
       >
         {/* check */}

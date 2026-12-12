@@ -1,0 +1,8 @@
+@layer components {
+  .base {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    font-weight: 450;
+    width: fit-content;
+  }
+}

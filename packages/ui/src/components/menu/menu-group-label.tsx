@@ -1,7 +1,7 @@
 import { Menu as BaseMenu } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerGroupStyles } from "../picker/picker-group.stylex"
+import pickerGroupStyles from "../picker/picker-group.module.css"
 
 export interface MenuGroupLabelProps extends Omit<BaseMenu.GroupLabel.Props, "className"> {
   className?: string

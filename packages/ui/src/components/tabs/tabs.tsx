@@ -1,7 +1,7 @@
 import { Tabs as BaseTabs } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { tabsStyles } from "./tabs.stylex"
+import tabsStyles from "./tabs.module.css"
 
 export interface TabsProps extends BaseTabs.Root.Props {}
 

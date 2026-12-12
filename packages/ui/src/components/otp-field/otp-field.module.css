@@ -1,0 +1,23 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    width: fit-content;
+  }
+
+  /* =================================================== */
+  /* Masked Input */
+  /* =================================================== */
+  .masked_input {
+    font-family: inherit;
+  }
+
+  [data-is-masked="true"] .masked_input {
+    font-family: var(--font-code);
+  }
+}

@@ -1,7 +1,7 @@
 import { ToggleGroup as BaseToggleGroup } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { toggleGroupStyles } from "./toggle-group.stylex"
+import toggleGroupStyles from "./toggle-group.module.css"
 
 export interface ToggleGroupProps extends BaseToggleGroup.Props {}
 

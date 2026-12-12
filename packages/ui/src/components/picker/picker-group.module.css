@@ -1,0 +1,22 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2px;
+  }
+
+  /* =================================================== */
+  /* Label */
+  /* =================================================== */
+  .label {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    font-weight: 450;
+    padding-block-end: 4px;
+    padding-block-start: 6px;
+    padding-inline: 12px;
+  }
+}

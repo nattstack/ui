@@ -1,6 +1,6 @@
 import type { ComponentProps, JSX } from "react"
 import { cn } from "../cn"
-import { dialogResponsiveBarStyles } from "./dialog-responsive-bar.stylex"
+import dialogResponsiveBarStyles from "./dialog-responsive-bar.module.css"
 
 export interface DialogResponsiveBarProps extends ComponentProps<"div"> {}
 

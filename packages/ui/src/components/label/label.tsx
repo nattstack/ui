@@ -1,6 +1,6 @@
 import type { ComponentProps, JSX } from "react"
 import { cn } from "../cn"
-import { labelStyles } from "./label.stylex"
+import labelStyles from "./label.module.css"
 
 export interface LabelProps extends ComponentProps<"label"> {}
 

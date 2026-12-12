@@ -1,7 +1,7 @@
 import { Tabs as BaseTabs } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { tabsUnderlineIndicatorStyles } from "./tabs-underline-indicator.stylex"
+import tabsUnderlineIndicatorStyles from "./tabs-underline-indicator.module.css"
 
 export interface TabsUnderlineIndicatorProps extends BaseTabs.Indicator.Props {}
 

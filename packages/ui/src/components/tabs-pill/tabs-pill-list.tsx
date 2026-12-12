@@ -2,7 +2,7 @@ import { Tabs as BaseTabs } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
 import { TabsPillIndicator } from "./tabs-pill-indicator"
-import { tabsPillListStyles } from "./tabs-pill-list.stylex"
+import tabsPillListStyles from "./tabs-pill-list.module.css"
 
 export interface TabsPillListProps extends BaseTabs.List.Props {}
 

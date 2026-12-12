@@ -26,9 +26,17 @@ export default defineConfig({
       name: "perfectionist",
       specifier: "eslint-plugin-perfectionist",
     },
+  ],
+  overrides: [
     {
-      name: "stylex",
-      specifier: "@stylexjs/eslint-plugin",
+      // Components style with CSS Modules, not Tailwind: `cn()` arguments are module class lookups
+      files: ["packages/ui/src/components/**"],
+      rules: {
+        "better-tailwindcss/enforce-consistent-class-order": "off",
+        "better-tailwindcss/enforce-consistent-line-wrapping": "off",
+        "better-tailwindcss/no-unknown-classes": "off",
+        "better-tailwindcss/no-unnecessary-whitespace": "off",
+      },
     },
   ],
   plugins: [
@@ -102,15 +110,6 @@ export default defineConfig({
     "react/no-multi-comp": "allow",
     "react/react-in-jsx-scope": "allow",
     "react/set-state-in-effect": "allow", // Allows `setState` in useEffect
-    "stylex/enforce-extension": "allow", // Repo convention keeps `create()` styles in `.stylex.ts` files
-    "stylex/no-conflicting-props": "error",
-    "stylex/no-legacy-contextual-styles": "error",
-    "stylex/no-lookahead-selectors": "allow", // `:has()` is within this repo's browser baseline
-    "stylex/no-nonstandard-styles": "error",
-    "stylex/no-unused": "error",
-    "stylex/sort-keys": "allow", // Keys are kept alphabetical instead, matching the rest of the repo
-    "stylex/valid-shorthands": "error",
-    "stylex/valid-styles": "error",
     "typescript/no-empty-interface": ["error", { allowSingleExtends: true }], // Allow types to be extensible
     "typescript/no-empty-object-type": ["error", { allowWithName: "Props$" }], // Allow types to be extensible
   },

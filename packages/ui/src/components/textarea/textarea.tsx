@@ -1,9 +1,7 @@
-// oxlint-disable better-tailwindcss/no-unknown-classes
-
 import type { ComponentProps, JSX } from "react"
 import { cn } from "../cn"
-import { inputStylesBy, inputStyles } from "../input/input.stylex"
-import { textareaStyles } from "./textarea.stylex"
+import inputStyles from "../input/input.module.css"
+import textareaStyles from "./textarea.module.css"
 
 export interface TextareaProps extends Omit<ComponentProps<"textarea">, "aria-pressed"> {
   active?: boolean
@@ -18,7 +16,7 @@ export function Textarea(props: TextareaProps): JSX.Element {
   const combinedClassName = cn(
     inputStyles.base,
     textareaStyles.base,
-    inputStylesBy.rounded[rounded ? "full" : "base"],
+    inputStyles[`rounded_${rounded ? "full" : "base"}`],
     className,
   )
 

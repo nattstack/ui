@@ -3,9 +3,9 @@ import type { JSX } from "react"
 import { cn } from "../cn"
 import { DialogResponsiveBackdrop } from "./dialog-responsive-backdrop"
 import { DialogResponsiveBar } from "./dialog-responsive-bar"
-import { dialogResponsivePopupStyles } from "./dialog-responsive-popup.stylex"
 import { DialogResponsivePortal } from "./dialog-responsive-portal"
 import { DialogResponsiveViewport } from "./dialog-responsive-viewport"
+import dialogResponsivePopupStyles from "./dialog-responsive-popup.module.css"
 
 export interface DialogResponsivePopupProps extends BaseDrawer.Popup.Props {}
 

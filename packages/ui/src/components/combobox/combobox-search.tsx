@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { comboboxSearchStyles } from "./combobox-search.stylex"
+import comboboxSearchStyles from "./combobox-search.module.css"
 
 export interface ComboboxSearchProps extends Omit<BaseCombobox.Input.Props, "className" | "size"> {
   className?: string
@@ -14,7 +14,7 @@ export function ComboboxSearch(props: ComboboxSearchProps): JSX.Element {
 
   return (
     <div className={combinedClassName} data-component="combobox-search">
-      <span className={cn(comboboxSearchStyles.icon)} data-component="combobox-search-icon">
+      <span className={comboboxSearchStyles.icon} data-component="combobox-search-icon">
         {/* magnifier */}
         <svg height="18" viewBox="0 0 18 18" width="18" xmlns="http://www.w3.org/2000/svg">
           <path
@@ -37,7 +37,7 @@ export function ComboboxSearch(props: ComboboxSearchProps): JSX.Element {
       </span>
 
       <BaseCombobox.Input
-        className={cn(comboboxSearchStyles.input)}
+        className={comboboxSearchStyles.input}
         data-component="combobox-search-input"
         {...rest}
       />

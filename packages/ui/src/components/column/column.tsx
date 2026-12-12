@@ -6,7 +6,7 @@ import {
   type JSX,
 } from "react"
 import { cn } from "../cn"
-import { columnStyles } from "./column.stylex"
+import columnStyles from "./column.module.css"
 
 export type ColumnProps<ComponentType extends ElementType = "div"> = ColumnInternalProps &
   ComponentProps<ComponentType>

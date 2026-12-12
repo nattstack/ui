@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX, ReactNode } from "react"
 import { cn } from "../cn"
-import { comboboxValueStyles } from "./combobox-value.stylex"
+import comboboxValueStyles from "./combobox-value.module.css"
 
 export interface ComboboxValueProps extends BaseCombobox.Value.Props {
   className?: string

@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerPopupStyles } from "../picker/picker-popup.stylex"
+import pickerPopupStyles from "../picker/picker-popup.module.css"
 
 export interface ComboboxContentProps
   extends
@@ -54,7 +54,7 @@ export function ComboboxContent(props: ComboboxContentProps): JSX.Element {
         alignOffset={alignOffset}
         anchor={anchor}
         arrowPadding={arrowPadding}
-        className={cn(pickerPopupStyles.positioner)}
+        className={pickerPopupStyles.positioner}
         collisionAvoidance={collisionAvoidance}
         collisionBoundary={collisionBoundary}
         collisionPadding={collisionPadding}

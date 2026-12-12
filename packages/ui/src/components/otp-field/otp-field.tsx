@@ -1,7 +1,7 @@
 import { OTPField as OTPFieldBase } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { otpFieldStyles } from "./otp-field.stylex"
+import otpFieldStyles from "./otp-field.module.css"
 
 export interface OTPFieldProps extends Omit<OTPFieldBase.Root.Props, "mask"> {
   masked?: OTPFieldBase.Root.Props["mask"]

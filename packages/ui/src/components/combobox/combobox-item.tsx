@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerItemStyles } from "../picker/picker-item.stylex"
+import pickerItemStyles from "../picker/picker-item.module.css"
 
 export interface ComboboxItemProps extends Omit<BaseCombobox.Item.Props, "className"> {
   className?: string
@@ -14,12 +14,12 @@ export function ComboboxItem(props: ComboboxItemProps): JSX.Element {
 
   return (
     <BaseCombobox.Item className={combinedClassName} data-component="combobox-item" {...rest}>
-      <span className={cn(pickerItemStyles.label)} data-component="combobox-item-text">
+      <span className={pickerItemStyles.label} data-component="combobox-item-text">
         {children}
       </span>
 
       <BaseCombobox.ItemIndicator
-        className={cn(pickerItemStyles.indicator)}
+        className={pickerItemStyles.indicator}
         data-component="combobox-item-indicator"
       >
         {/* check */}

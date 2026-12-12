@@ -1,11 +1,11 @@
-// oxlint-disable react/button-has-type better-tailwindcss/no-unknown-classes
+// oxlint-disable react/button-has-type
 
 import type { JSX, ReactNode } from "react"
 import type { ButtonProps } from "../button/button"
 import { ButtonSpinner } from "../button/button-spinner"
-import { buttonStylesBy, buttonStyles } from "../button/button.stylex"
 import { cn } from "../cn"
-import { iconButtonStyles, iconButtonStylesBy } from "./icon-button.stylex"
+import buttonStyles from "../button/button.module.css"
+import iconButtonStyles from "./icon-button.module.css"
 
 export interface IconButtonProps extends Omit<
   ButtonProps,
@@ -28,13 +28,13 @@ export function IconButton(props: IconButtonProps): JSX.Element {
 
   const combinedClassName = cn(
     buttonStyles.base,
-    buttonStylesBy.rounded[rounded ? "full" : "base"][size],
-    buttonStylesBy.size[size],
-    buttonStylesBy.variant[variant],
-    buttonStylesBy.width.base,
+    buttonStyles[`rounded_${rounded ? "full" : "base"}_${size}`],
+    buttonStyles[`size_${size}`],
+    buttonStyles[`variant_${variant}`],
+    buttonStyles.width_base,
     (disabled || loading) && buttonStyles.disabled,
     iconButtonStyles.base,
-    iconButtonStylesBy.size[size],
+    iconButtonStyles[`size_${size}`],
     className,
   )
 

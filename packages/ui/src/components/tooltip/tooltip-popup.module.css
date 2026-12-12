@@ -1,0 +1,49 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: var(--color-bg-inverse);
+    border-radius: 8px;
+    box-shadow:
+      0 1px 3px 0 rgb(0 0 0 / 0.1),
+      0 1px 2px -1px rgb(0 0 0 / 0.1);
+    color: var(--color-text-inverse);
+    font-size: 13px;
+    font-weight: 450;
+    opacity: 1;
+    padding-block: 4px;
+    padding-inline: 8px;
+    scale: 1;
+    transform-origin: var(--transform-origin);
+    transition-duration: 150ms;
+    transition-property: opacity, scale;
+  }
+
+  .base:is([data-ending-style], [data-starting-style]) {
+    opacity: 0;
+    scale: 0.975;
+  }
+
+  .base:is([data-instant]) {
+    transition-duration: 0ms;
+    transition-property: none;
+  }
+
+  /* =================================================== */
+  /* Portal */
+  /* =================================================== */
+  .portal {
+    isolation: isolate;
+    position: relative;
+    z-index: 50;
+  }
+
+  /* =================================================== */
+  /* Positioner */
+  /* =================================================== */
+  .positioner {
+    isolation: isolate;
+    z-index: 50;
+  }
+}

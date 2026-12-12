@@ -1,0 +1,18 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    display: flex;
+    flex-direction: column;
+    outline-color: transparent;
+    outline-offset: -2px;
+    outline-style: solid;
+    outline-width: 0;
+  }
+
+  .base:focus-visible {
+    outline-color: var(--color-accent-9);
+    outline-width: 2px;
+  }
+}

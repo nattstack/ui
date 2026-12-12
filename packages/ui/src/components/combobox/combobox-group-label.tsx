@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerGroupStyles } from "../picker/picker-group.stylex"
+import pickerGroupStyles from "../picker/picker-group.module.css"
 
 export interface ComboboxGroupLabelProps extends Omit<BaseCombobox.GroupLabel.Props, "className"> {
   className?: string

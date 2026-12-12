@@ -1,0 +1,16 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: var(--color-neutral-3);
+    border-radius: 12px;
+    display: flex;
+    height: 40px;
+    isolation: isolate;
+    overflow-x: auto;
+    padding: 2px;
+    position: relative;
+    width: fit-content;
+  }
+}

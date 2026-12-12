@@ -1,7 +1,7 @@
 import { Select as BaseSelect } from "@base-ui/react"
 import type { JSX, ReactNode } from "react"
 import { cn } from "../cn"
-import { selectValueStyles } from "./select-value.stylex"
+import selectValueStyles from "./select-value.module.css"
 
 export interface SelectValueProps extends BaseSelect.Value.Props {}
 

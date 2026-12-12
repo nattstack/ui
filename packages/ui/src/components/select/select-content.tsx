@@ -1,8 +1,8 @@
 import { Select as BaseSelect } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerListStyles } from "../picker/picker-list.stylex"
-import { pickerPopupStyles } from "../picker/picker-popup.stylex"
+import pickerListStyles from "../picker/picker-list.module.css"
+import pickerPopupStyles from "../picker/picker-popup.module.css"
 
 export interface SelectContentProps
   extends
@@ -58,7 +58,7 @@ export function SelectContent(props: SelectContentProps): JSX.Element {
         alignOffset={alignOffset}
         anchor={anchor}
         arrowPadding={arrowPadding}
-        className={cn(pickerPopupStyles.positioner)}
+        className={pickerPopupStyles.positioner}
         collisionAvoidance={collisionAvoidance}
         collisionBoundary={collisionBoundary}
         collisionPadding={collisionPadding}
@@ -70,7 +70,7 @@ export function SelectContent(props: SelectContentProps): JSX.Element {
         sticky={sticky}
       >
         <BaseSelect.Popup className={combinedClassName} data-component="select-content" {...rest}>
-          <BaseSelect.List className={cn(pickerListStyles.base)} data-component="select-list">
+          <BaseSelect.List className={pickerListStyles.base} data-component="select-list">
             {children}
           </BaseSelect.List>
         </BaseSelect.Popup>

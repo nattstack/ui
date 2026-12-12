@@ -1,0 +1,15 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: var(--color-accent-9);
+    bottom: 0;
+    height: 2px;
+    left: var(--active-tab-left);
+    position: absolute;
+    transition-duration: 150ms;
+    transition-property: left, width;
+    width: var(--active-tab-width);
+  }
+}

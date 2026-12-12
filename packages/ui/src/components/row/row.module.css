@@ -1,0 +1,6 @@
+@layer components {
+  .base {
+    display: flex;
+    flex-direction: row;
+  }
+}

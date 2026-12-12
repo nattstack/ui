@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerListStyles } from "../picker/picker-list.stylex"
+import pickerListStyles from "../picker/picker-list.module.css"
 
 export interface ComboboxListProps extends Omit<BaseCombobox.List.Props, "className"> {
   className?: string

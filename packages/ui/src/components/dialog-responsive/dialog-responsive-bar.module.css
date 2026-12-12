@@ -1,0 +1,20 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    background-color: var(--color-neutral-4);
+    border-radius: 9999px;
+    display: none;
+    height: 4px;
+    margin-block: 12px;
+    margin-inline: auto;
+    width: 48px;
+  }
+
+  @media (max-width: 640px) {
+    .base {
+      display: block;
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import { Tabs as BaseTabs } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { tabsSegmentedTabStyles } from "./tabs-segmented-tab.stylex"
+import tabsSegmentedTabStyles from "./tabs-segmented-tab.module.css"
 
 export interface TabsSegmentedTabProps extends BaseTabs.Tab.Props {}
 

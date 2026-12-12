@@ -1,10 +1,8 @@
-// oxlint-disable better-tailwindcss/no-unknown-classes
-
 import type { ComponentProps, ElementType, JSX, ReactNode } from "react"
 import type { ButtonSize, ButtonVariant } from "../button/button"
-import { buttonStylesBy, buttonStyles } from "../button/button.stylex"
 import { cn } from "../cn"
-import { iconButtonStyles, iconButtonStylesBy } from "../icon-button/icon-button.stylex"
+import buttonStyles from "../button/button.module.css"
+import iconButtonStyles from "../icon-button/icon-button.module.css"
 
 export type IconButtonLinkProps<ComponentType extends ElementType = "a"> =
   IconButtonLinkInternalProps<ComponentType> &
@@ -33,12 +31,12 @@ export function IconButtonLink<ComponentType extends ElementType = "a">(
 
   const combinedClassName = cn(
     buttonStyles.base,
-    buttonStylesBy.rounded[rounded ? "full" : "base"][size],
-    buttonStylesBy.size[size],
-    buttonStylesBy.variant[variant],
-    buttonStylesBy.width.base,
+    buttonStyles[`rounded_${rounded ? "full" : "base"}_${size}`],
+    buttonStyles[`size_${size}`],
+    buttonStyles[`variant_${variant}`],
+    buttonStyles.width_base,
     iconButtonStyles.base,
-    iconButtonStylesBy.size[size],
+    iconButtonStyles[`size_${size}`],
     className,
   )
 

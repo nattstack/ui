@@ -1,0 +1,18 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 4px;
+    row-gap: 2px;
+    scroll-padding: 4px;
+  }
+
+  .base:is([data-empty]) {
+    display: none;
+  }
+}

@@ -1,0 +1,19 @@
+@layer components {
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    color: transparent;
+    font-size: 0;
+    font-weight: 400;
+    padding: 0;
+    text-align: center;
+  }
+
+  .base:not(:empty) {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    font-weight: 450;
+    padding: 8px 12px;
+  }
+}

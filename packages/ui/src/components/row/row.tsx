@@ -6,7 +6,7 @@ import {
   type JSX,
 } from "react"
 import { cn } from "../cn"
-import { rowStyles } from "./row.stylex"
+import rowStyles from "./row.module.css"
 
 export type RowProps<ComponentType extends ElementType = "div"> = ComponentProps<ComponentType> &
   RowInternalProps

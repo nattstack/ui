@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerSeparatorStyles } from "../picker/picker-separator.stylex"
+import pickerSeparatorStyles from "../picker/picker-separator.module.css"
 
 export interface ComboboxSeparatorProps extends Omit<BaseCombobox.Separator.Props, "className"> {
   className?: string

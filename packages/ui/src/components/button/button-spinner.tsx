@@ -1,33 +1,21 @@
 import type { CSSProperties, JSX } from "react"
-import { cn } from "../cn"
-import { buttonSpinnerStyles } from "./button-spinner.stylex"
+import styles from "./button-spinner.module.css"
 
 const SIZE = 18
 
-const BAR_STYLES = [
-  buttonSpinnerStyles[1],
-  buttonSpinnerStyles[2],
-  buttonSpinnerStyles[3],
-  buttonSpinnerStyles[4],
-  buttonSpinnerStyles[5],
-  buttonSpinnerStyles[6],
-  buttonSpinnerStyles[7],
-  buttonSpinnerStyles[8],
-  buttonSpinnerStyles[9],
-  buttonSpinnerStyles[10],
-  buttonSpinnerStyles[11],
-  buttonSpinnerStyles[12],
-] as const
+const BAR_COUNT = 12
+
+const BARS = Array.from({ length: BAR_COUNT }, (_, index) => index)
 
 export function ButtonSpinner(): JSX.Element {
   return (
     <div
-      className={cn(buttonSpinnerStyles.base)}
+      className={styles.base}
       data-component="button-spinner"
       style={{ "--size": `${SIZE}px` } as CSSProperties}
     >
-      {BAR_STYLES.map((barStyle, index) => (
-        <div className={cn(buttonSpinnerStyles.bar, barStyle)} key={index} />
+      {BARS.map((index) => (
+        <div className={styles.bar} key={index} />
       ))}
     </div>
   )

@@ -1,7 +1,7 @@
 import { Select as BaseSelect } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { pickerItemStyles } from "../picker/picker-item.stylex"
+import pickerItemStyles from "../picker/picker-item.module.css"
 
 export interface SelectItemProps extends Omit<BaseSelect.Item.Props, "className"> {
   className?: string
@@ -14,12 +14,12 @@ export function SelectItem(props: SelectItemProps): JSX.Element {
 
   return (
     <BaseSelect.Item className={combinedClassName} data-component="select-item" {...rest}>
-      <BaseSelect.ItemText className={cn(pickerItemStyles.label)} data-component="select-item-text">
+      <BaseSelect.ItemText className={pickerItemStyles.label} data-component="select-item-text">
         {children}
       </BaseSelect.ItemText>
 
       <BaseSelect.ItemIndicator
-        className={cn(pickerItemStyles.indicator)}
+        className={pickerItemStyles.indicator}
         data-component="select-item-indicator"
       >
         {/* check */}

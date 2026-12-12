@@ -1,0 +1,65 @@
+@layer components {
+  /* =================================================== */
+  /* Wrapper */
+  /* =================================================== */
+  .wrapper {
+    --border-radius: 12px;
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-shrink: 0;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* =================================================== */
+  /* Base */
+  /* =================================================== */
+  .base {
+    --border-radius: 12px;
+    align-items: center;
+    background-color: transparent;
+    border-radius: var(--border-radius);
+    color: var(--color-neutral-12);
+    column-gap: 8px;
+    cursor: pointer;
+    display: flex;
+    flex-shrink: 0;
+    font-size: 14px;
+    font-weight: 450;
+    height: 40px;
+    justify-content: center;
+    outline-color: var(--color-accent-9);
+    outline-offset: -4px;
+    outline-style: solid;
+    outline-width: 0;
+    padding-block: 0;
+    padding-inline: 14px;
+    transition-duration: 150ms;
+    transition-property: background-color, color;
+    white-space: nowrap;
+  }
+
+  .base:hover {
+    background-color: var(--color-neutral-4);
+  }
+
+  /* After :hover so the active tab stays transparent over the indicator. */
+  .base:is([data-active]) {
+    background-color: transparent;
+    color: var(--color-neutral-1);
+  }
+
+  .base:focus-visible {
+    outline-width: 2px;
+  }
+
+  /* =================================================== */
+  /* Background */
+  /* =================================================== */
+  .background {
+    background-color: var(--color-neutral-3);
+    inset: 0;
+    position: absolute;
+    z-index: -2;
+  }
+}

@@ -1,7 +1,7 @@
 import { Combobox as BaseCombobox } from "@base-ui/react"
 import type { JSX } from "react"
 import { cn } from "../cn"
-import { comboboxEmptyStyles } from "./combobox-empty.stylex"
+import comboboxEmptyStyles from "./combobox-empty.module.css"
 
 export interface ComboboxEmptyProps extends Omit<BaseCombobox.Empty.Props, "className"> {
   className?: string
