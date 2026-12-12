@@ -7,7 +7,7 @@ import { tabsSegmentedListStyles } from "./tabs-segmented-list.stylex"
 export interface TabsSegmentedListProps extends BaseTabs.List.Props {}
 
 export function TabsSegmentedList(props: TabsSegmentedListProps): JSX.Element {
-  const { className = "", children = undefined, ...rest } = props
+  const { className = "", children, ...rest } = props
 
   const combinedClassName = cn(tabsSegmentedListStyles.base, className)
 

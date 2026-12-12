@@ -7,7 +7,7 @@ export interface TooltipPopupProps
   extends Pick<BaseTooltip.Positioner.Props, "side" | "sideOffset">, BaseTooltip.Popup.Props {}
 
 export function TooltipPopup(props: TooltipPopupProps): JSX.Element {
-  const { children = undefined, className = "", side = "top", sideOffset = 4, ...rest } = props
+  const { children, className = "", side = "top", sideOffset = 4, ...rest } = props
 
   const combinedClassName = cn(tooltipPopupStyles.base, className)
 

@@ -7,9 +7,9 @@ export interface SelectValueProps extends BaseSelect.Value.Props {}
 
 export function SelectValue(props: SelectValueProps): JSX.Element {
   const {
-    children = undefined,
+    children,
     className = "",
-    placeholder = undefined,
+    placeholder,
     // oxlint-disable-next-line react/todo
     render = <div />,
     ...rest

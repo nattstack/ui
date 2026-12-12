@@ -7,7 +7,7 @@ import { checkboxStyles } from "./checkbox.stylex"
 export interface CheckboxProps extends ComponentProps<typeof BaseCheckbox.Root> {}
 
 export function Checkbox(props: CheckboxProps): JSX.Element {
-  const { children = undefined, className = "", ...rest } = props
+  const { children, className = "", ...rest } = props
 
   const combinedClassName = cn(checkboxStyles.base, className)
 

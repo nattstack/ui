@@ -7,7 +7,7 @@ import { tabsPillListStyles } from "./tabs-pill-list.stylex"
 export interface TabsPillListProps extends BaseTabs.List.Props {}
 
 export function TabsPillList(props: TabsPillListProps): JSX.Element {
-  const { className = "", children = undefined, ...rest } = props
+  const { className = "", children, ...rest } = props
 
   const combinedClassName = cn(tabsPillListStyles.base, className)
 

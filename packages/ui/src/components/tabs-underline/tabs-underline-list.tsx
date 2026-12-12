@@ -7,7 +7,7 @@ import { tabsUnderlineListStyles } from "./tabs-underline-list.stylex"
 export interface TabsUnderlineListProps extends BaseTabs.List.Props {}
 
 export function TabsUnderlineList(props: TabsUnderlineListProps): JSX.Element {
-  const { className = "", children = undefined, ...rest } = props
+  const { className = "", children, ...rest } = props
 
   const combinedClassName = cn(tabsUnderlineListStyles.base, className)
 

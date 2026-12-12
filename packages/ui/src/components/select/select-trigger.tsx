@@ -11,7 +11,7 @@ export interface SelectTriggerProps extends BaseSelect.Trigger.Props {
 export type SelectTriggerSize = 32 | 36 | 40 | 44 | 48
 
 export function SelectTrigger(props: SelectTriggerProps): JSX.Element {
-  const { children = undefined, className = "", rounded = false, size = 40, ...rest } = props
+  const { children, className = "", rounded = false, size = 40, ...rest } = props
 
   const combinedClassName = cn(
     pickerTriggerStyles.base,

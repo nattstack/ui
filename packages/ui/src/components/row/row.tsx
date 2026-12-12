@@ -23,14 +23,14 @@ interface RowInternalProps {
 
 export function Row(props: RowProps): JSX.Element {
   const {
-    alignItems = undefined,
+    alignItems,
     as = "div",
     className = "",
-    flexWrap = undefined,
-    gap = undefined,
-    gapX = undefined,
-    gapY = undefined,
-    justifyContent = undefined,
+    flexWrap,
+    gap,
+    gapX,
+    gapY,
+    justifyContent,
     style: customStyle,
     ...rest
   } = props

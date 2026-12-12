@@ -28,20 +28,20 @@ export interface ComboboxContentProps
 export function ComboboxContent(props: ComboboxContentProps): JSX.Element {
   const {
     align = "start",
-    alignOffset = undefined,
-    anchor = undefined,
-    arrowPadding = undefined,
+    alignOffset,
+    anchor,
+    arrowPadding,
     children,
     className = "",
-    collisionAvoidance = undefined,
-    collisionBoundary = undefined,
-    collisionPadding = undefined,
-    container = undefined,
-    disableAnchorTracking = undefined,
-    positionMethod = undefined,
+    collisionAvoidance,
+    collisionBoundary,
+    collisionPadding,
+    container,
+    disableAnchorTracking,
+    positionMethod,
     side = "bottom",
     sideOffset = 6,
-    sticky = undefined,
+    sticky,
     ...rest
   } = props
 

@@ -5,7 +5,7 @@ import { labelStyles } from "./label.stylex"
 export interface LabelProps extends ComponentProps<"label"> {}
 
 export function Label(props: LabelProps): JSX.Element {
-  const { className = "", htmlFor = undefined, children = undefined, ...rest } = props
+  const { className = "", htmlFor, children, ...rest } = props
 
   const combinedClassName = cn(labelStyles.base, className)
 

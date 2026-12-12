@@ -8,7 +8,7 @@ export interface ComboboxValueProps extends BaseCombobox.Value.Props {
 }
 
 export function ComboboxValue(props: ComboboxValueProps): JSX.Element {
-  const { children = undefined, className = "", placeholder = undefined, ...rest } = props
+  const { children, className = "", placeholder, ...rest } = props
 
   /* When nothing is selected, Base UI still calls function children (passing
      null) and ignores the placeholder, so the function may crash or render

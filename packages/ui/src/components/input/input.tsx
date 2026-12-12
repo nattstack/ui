@@ -18,10 +18,10 @@ export function Input(props: InputProps): JSX.Element {
   const {
     className = "",
     active = false,
-    invalid = undefined,
+    invalid,
     rounded = false,
     size = 48,
-    valid = undefined,
+    valid,
     ...rest
   } = props
 

@@ -11,7 +11,7 @@ export interface ComboboxTriggerProps extends BaseCombobox.Trigger.Props {
 export type ComboboxTriggerSize = 32 | 36 | 40 | 44 | 48
 
 export function ComboboxTrigger(props: ComboboxTriggerProps): JSX.Element {
-  const { children = undefined, className = "", rounded = false, size = 40, ...rest } = props
+  const { children, className = "", rounded = false, size = 40, ...rest } = props
 
   const combinedClassName = cn(
     pickerTriggerStyles.base,

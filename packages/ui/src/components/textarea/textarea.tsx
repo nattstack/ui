@@ -13,14 +13,7 @@ export interface TextareaProps extends Omit<ComponentProps<"textarea">, "aria-pr
 }
 
 export function Textarea(props: TextareaProps): JSX.Element {
-  const {
-    className = "",
-    active = false,
-    invalid = undefined,
-    rounded = false,
-    valid = undefined,
-    ...rest
-  } = props
+  const { className = "", active = false, invalid, rounded = false, valid, ...rest } = props
 
   const combinedClassName = cn(
     inputStyles.base,

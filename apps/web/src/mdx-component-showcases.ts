@@ -17,7 +17,7 @@ export function mdxComponentShowcases(): Plugin {
   return {
     enforce: "pre",
     name: "mdx-component-showcases",
-    transform(code, id) {
+    transform(code, id): { code: string } | undefined {
       if (!id.includes(".mdx")) {
         return
       }
